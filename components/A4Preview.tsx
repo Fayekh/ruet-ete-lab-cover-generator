@@ -115,17 +115,17 @@ export default function A4Preview({ formData }: A4PreviewProps) {
           <div className="w-full mt-[-12]">
             <div className="flex justify-between items-start w-full mt-5 px-2">
               <div className="text-left pl-5">
-                <p className="font-times text-[15px] mb-2 border-b border-black">
+                <p className="font-times text-[15px] mb-[-15] border-b border-black">
                   Report
                 </p>
               </div>
               <div className="text-center">
-                <p className="font-times text-[15px] mb-2">
+                <p className="font-times text-[15px] mb-[-15]">
                   (Teacher's Section)
                 </p>
               </div>
               <div className="text-right pr-5">
-                <p className=" font-times text-[15px] mb-2 border-b border-black">
+                <p className=" font-times text-[15px] mb-[-15] border-b border-black">
                   Viva
                 </p>
               </div>
